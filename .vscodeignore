@@ -2,6 +2,8 @@
 .vscode-test/**
 .github/**
 .cursor/**
+.claude/**
+CLAUDE.md
 # Private AI maintainer docs — these live only in the BelvoirDynamics monorepo
 # and do not exist in this public clone, but the ignore list is kept identical
 # in both copies so a VSIX packaged from either location can never ship them.

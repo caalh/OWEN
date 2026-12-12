@@ -1,5 +1,6 @@
 # AI maintainer docs live only in BelvoirDynamics/owen/ (private monorepo) — do not add here
 AGENTS.md
+CLAUDE.md
 AI_CHANGELOG.md
 AI_MAINTAINER_GUIDE.md
 PROJECT_STRUCTURE.md
