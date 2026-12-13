@@ -1,5 +1,6 @@
 // ZAID <-> element/nuclide mapping shared by all conversion targets.
-// Mirrors groves/src/groves/converter.py (keep in sync).
+// Began as a mirror of the retired GROVES desktop converter (archive/groves-desktop in the
+// BelvoirDynamics monorepo); OWEN is now the only copy.
 
 export const Z_TO_ELEMENT: Record<number, string> = {
     1: 'H', 2: 'He', 3: 'Li', 4: 'Be', 5: 'B', 6: 'C', 7: 'N', 8: 'O',

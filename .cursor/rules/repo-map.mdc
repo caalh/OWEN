@@ -1,0 +1,14 @@
+---
+description: Repo map — public OWEN mirror; edits come from the monorepo, versions must match the site
+alwaysApply: true
+---
+
+# Where this repo sits
+
+This is the public OWEN repo. Its source is mirrored from OWEN's development copy in the BelvoirDynamics monorepo; make code changes there first, then copy them here, so the next mirror does not undo them.
+- `src/preview/`, `src/converter/`, `src/compare/canonical.ts` also feed reactormc.net's browser converter and visualizer (`npm run sync:owen-vendor` in the site repo).
+- A release here (tag + VSIX) must match the version on reactormc.net and in the products tables (`owen-semver.mdc`).
+
+Before calling a change done, run the drift check (the maintainers run it from their checkout of the site repo); it must pass with `--strict` before a release.
+
+After editing any `.cursor/rules/*.mdc` here, run `node scripts/sync-claude-rules.mjs` so Claude Code sees the change (Cursor reads the `.mdc` directly; Claude Code reads the copy in `.claude/rules/`).

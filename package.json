@@ -1140,6 +1140,8 @@
     ]
   },
   "scripts": {
+    "sync:claude-rules": "node scripts/sync-claude-rules.mjs",
+    "verify:claude-rules": "node scripts/sync-claude-rules.mjs --check",
     "vscode:prepublish": "npm run typecheck && node esbuild.js --production",
     "compile": "node esbuild.js",
     "watch": "node esbuild.js --watch",

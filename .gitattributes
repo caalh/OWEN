@@ -1,0 +1,24 @@
+# Line endings. Git stores LF, and the working tree is LF too, so files written
+# by editors and tools on Windows stop showing up as modified when only
+# core.autocrlf disagrees with them. Windows-only scripts keep CRLF.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.vbs text eol=crlf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.vsix binary
+*.docx binary
+*.xlsx binary
+*.woff binary
+*.woff2 binary
+*.h5 binary
+*.npz binary

@@ -7,7 +7,7 @@
 // emitMcnpFromTrace() converts to an MCNP deck. This handles scripts the
 // static parser cannot (functions, loops, comprehensions — e.g. the native
 // BEAVRS full-core deck). Keep the JSON schema in sync with tracedModel.ts
-// and with the GROVES copy (groves/src/groves/owen_trace_openmc.py).
+// (The retired GROVES desktop app had a Python copy; it is no longer maintained.)
 
 export const TRACE_HARNESS_PY = String.raw`#!/usr/bin/env python3
 # OWEN OpenMC trace harness (BelvoirDynamics). Pure Python, ASCII only.

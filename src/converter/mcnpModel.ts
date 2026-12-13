@@ -1,5 +1,5 @@
 // MCNP deck -> intermediate representation used by every conversion target.
-// Parsing logic began as a TypeScript port of groves/src/groves/converter.py
+// Parsing logic began as a TypeScript port of the retired GROVES desktop converter.py
 // and has since grown a full boolean region AST, keyword-split cell parsing
 // (u/lat/fill/trcl/tmp), lattice fill-array decoding, tally/fmesh capture and
 // TR-card support. GROVES converter.py mirrors this file — keep in sync.
